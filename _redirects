@@ -1,0 +1,8 @@
+# Cloudflare Pages redirects — https://developers.cloudflare.com/pages/configuration/redirects/
+# Format: <from> <to> <status>
+
+# Friendly short links to sections of the home page
+/contact   /#contact   301
+/services  /#services  301
+/about     /#about     301
+/work      /#work      301

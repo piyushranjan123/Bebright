@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0E3A36"/>
+  <g transform="translate(80 80) scale(1.75)">
+    <rect width="64" height="64" rx="14" fill="#15524C"/>
+    <path d="M20 16h11a8 8 0 0 1 0 16H20zM20 32h13a8 8 0 0 1 0 16H20z" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="48" cy="15" r="5" fill="#F4C430"/>
+  </g>
+  <text x="80" y="340" font-family="Helvetica Neue, Arial, sans-serif" font-size="84" font-weight="800" fill="#fff">BrightInnotech</text>
+  <text x="80" y="420" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" fill="#D5DEDB">Custom software, cloud and IT support</text>
+  <rect x="80" y="500" width="160" height="10" rx="5" fill="#F4C430"/>
+</svg>
