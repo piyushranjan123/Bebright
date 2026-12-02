@@ -122,6 +122,17 @@ Cloudflare redeploys automatically on every push.
 
 Cloudflare picks up `_headers`, `_redirects`, `404.html` and the `functions/` folder automatically.
 
+### Using a Cloudflare *Worker* instead (deploy command `npx wrangler deploy`)
+
+If Cloudflare created a **Worker** and asks for a deploy command, keep it as `npx wrangler deploy`.
+The files `wrangler.jsonc`, `worker.js` and `.assetsignore` make that work:
+
+- `wrangler.jsonc` — the `"name"` must match your Worker's name in the dashboard (default here: `bebright`).
+- `worker.js` — runs the contact form at `/api/contact` (it reuses `functions/api/contact.js`).
+- `.assetsignore` — keeps code and config files from being published as part of the website.
+
+Contact-form settings go in the Worker's **Settings → Variables and Secrets** (same names as in step 4).
+
 ---
 
 ## 4. Turn on the contact form

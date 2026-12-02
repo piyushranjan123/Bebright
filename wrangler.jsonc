@@ -1,0 +1,21 @@
+// Cloudflare Workers config — used when Cloudflare runs `npx wrangler deploy`.
+// It serves the website files and runs the contact form at /api/contact.
+{
+  // EDIT: must match your Worker's name in the Cloudflare dashboard
+  "name": "bebright",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+
+  // The website files are served from this folder.
+  // Files listed in .assetsignore (config, code, README) are NOT published.
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  },
+
+  // Keep the contact-form settings you add in the dashboard
+  // (Settings > Variables and Secrets) when the site redeploys.
+  "keep_vars": true,
+
+  "observability": { "enabled": true }
+}
